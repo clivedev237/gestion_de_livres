@@ -1,6 +1,5 @@
 package org.example;
 
-import org.example.projet_java_1.DatabaseConnection;
 import org.example.projet_java_1.Genre;
 import org.example.projet_java_1.Livre;
 
@@ -17,8 +16,6 @@ public class Main {
    static Scanner scanner= new Scanner(System.in);
 
     public static void main(String[] args) {
-
-        DatabaseConnection.getConnection();
 
 
         int choix ;
